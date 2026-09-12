@@ -1435,6 +1435,22 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
   letter-spacing: 0;
 }
 
+.figma-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  overflow: hidden;
+}
+
+.figma-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
 /* --- About page --- */
 .about-wip {
   overflow: hidden;
