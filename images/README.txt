@@ -7,7 +7,7 @@ Embed (hero iframe — ../emily interaction/index.html uses these via data attri
 Project thumbnails & CMS heroes:
   project-pulse.jpg
   project-luma.jpg
-  project-identifi.jpg
+  identifi/identifi-mockup.png (and other Identifi case study assets)
   project-archive.jpg
 
 Gallery:
