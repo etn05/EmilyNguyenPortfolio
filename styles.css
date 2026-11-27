@@ -586,10 +586,15 @@ a.filter-chip:hover {
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.project-card-thumb img {
+.project-card-thumb img,
+.project-card-thumb video {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.project-card-thumb--left video {
+  object-position: left center;
 }
 
 .project-card.is-hidden {
@@ -3407,6 +3412,26 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
 
 .pulse-block > *:not(.pulse-block__head) {
   grid-column: 2;
+}
+
+.pulse-video--nines {
+  aspect-ratio: 2062 / 1414;
+}
+
+.pulse-video--nines video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+.nines-caption {
+  margin: 0.7rem 0 0;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
 }
 
 @media (max-width: 900px) {
