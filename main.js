@@ -205,27 +205,62 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
+  const lightboxVideo = lightboxEl.querySelector(".lightbox__video");
+  const lightboxEmbed = lightboxEl.querySelector(".lightbox__embed");
+
   const state = {
     srcs: null,
+    types: null,
     index: 0,
     lastFocus: null,
     altSingle: "",
     captions: null,
   };
 
+  function mediaType(index) {
+    return state.types && state.types[index] ? state.types[index] : "image";
+  }
+
+  function clearExpandedMedia() {
+    lightboxEl.classList.remove("is-video", "is-embed");
+    if (lightboxVideo) {
+      lightboxVideo.pause();
+      lightboxVideo.removeAttribute("src");
+      lightboxVideo.load();
+    }
+    if (lightboxEmbed) {
+      lightboxEmbed.removeAttribute("src");
+    }
+  }
+
   function renderLightbox() {
     if (!state.srcs || !state.srcs.length) return;
     const multi = state.srcs.length > 1;
+    const src = state.srcs[state.index];
+    const type = mediaType(state.index);
     btnPrev.hidden = !multi;
     btnNext.hidden = !multi;
-    lightboxImg.src = state.srcs[state.index];
-    if (multi) {
+    clearExpandedMedia();
+    if (type === "video" && lightboxVideo) {
+      lightboxEl.classList.add("is-video");
+      lightboxVideo.src = src;
+      lightboxVideo.play().catch(function () {});
+    } else if (type === "youtube" && lightboxEmbed) {
+      lightboxEl.classList.add("is-embed");
+      lightboxEmbed.src = src;
+    } else {
+      lightboxImg.src = src;
+    }
+    if (multi && String(state.srcs[0]).indexOf("aphex_menu") !== -1) {
       lightboxImg.alt =
         "Aphex menu, page " +
         (state.index + 1) +
         " of " +
         state.srcs.length +
         ".";
+    } else if (multi) {
+      lightboxImg.alt =
+        "Piece " + (state.index + 1) + " of " + state.srcs.length + ".";
     } else {
       lightboxImg.alt = state.altSingle || "";
     }
@@ -241,6 +276,7 @@
     );
     state.altSingle =
       state.srcs.length > 1 ? "" : opts.altSingle || "";
+    state.types = opts.types || null;
     state.captions = opts.captions || captionsForSrcs(opts.srcs);
     lightboxEl.classList.add("is-open");
     lightboxEl.setAttribute("aria-hidden", "false");
@@ -255,7 +291,9 @@
     lightboxEl.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
     state.srcs = null;
+    state.types = null;
     state.captions = null;
+    clearExpandedMedia();
     lightboxImg.removeAttribute("src");
     if (lightboxCaption) {
       lightboxCaption.innerHTML = "";
@@ -311,16 +349,35 @@
       tile.addEventListener("click", function () {
         const src = tile.getAttribute("data-lightbox-src");
         if (!src) return;
+        const groupName = tile.getAttribute("data-lightbox-group");
+        let tiles = [tile];
+        if (groupName) {
+          tiles = Array.prototype.slice.call(
+            document.querySelectorAll(
+              '.gallery-tile[data-lightbox-group="' +
+                groupName.replace(/"/g, "") +
+                '"]'
+            )
+          );
+          if (!tiles.length) tiles = [tile];
+        }
+        const index = Math.max(0, tiles.indexOf(tile));
         const img = tile.querySelector("img");
         const altSingle = img ? img.getAttribute("alt") || "" : "";
-        const captionAttr = tile.getAttribute("data-lightbox-caption");
         openLightbox({
-          srcs: [src],
-          index: 0,
-          altSingle: altSingle,
-          captions: [
-            captionAttr !== null ? captionAttr : captionForSrc(src),
-          ],
+          srcs: tiles.map(function (item) {
+            return item.getAttribute("data-lightbox-src");
+          }),
+          types: tiles.map(function (item) {
+            return item.getAttribute("data-lightbox-type") || "image";
+          }),
+          index: index,
+          altSingle: tiles.length > 1 ? "" : altSingle,
+          captions: tiles.map(function (item) {
+            const captionAttr = item.getAttribute("data-lightbox-caption");
+            const itemSrc = item.getAttribute("data-lightbox-src");
+            return captionAttr !== null ? captionAttr : captionForSrc(itemSrc);
+          }),
         });
       });
     }
