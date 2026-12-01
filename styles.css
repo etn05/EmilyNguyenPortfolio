@@ -3641,6 +3641,10 @@ html:has(body.case-study-page--pulse) {
   aspect-ratio: 4 / 5;
 }
 
+.archive-tile--canvas {
+  aspect-ratio: 9 / 16;
+}
+
 .archive-tile--square {
   aspect-ratio: 1;
 }
@@ -3648,6 +3652,16 @@ html:has(body.case-study-page--pulse) {
 .archive-tile--left img,
 .archive-tile--left video {
   object-position: left center;
+}
+
+.archive-tile--top img,
+.archive-tile--top video {
+  object-position: center top;
+}
+
+.archive-tile--span2 {
+  grid-row: span 2;
+  aspect-ratio: auto;
 }
 
 .archive-tile__meta {
@@ -3755,8 +3769,14 @@ html:has(body.case-study-page--pulse) {
   }
 
   .archive-tile--lead,
-  .archive-tile--12 {
+  .archive-tile--12,
+  .archive-tile--site {
     grid-column: span 2;
+  }
+
+  .archive-tile--span2 {
+    grid-row: auto;
+    aspect-ratio: 16 / 10;
   }
 }
 
