@@ -3508,10 +3508,19 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
   font-size: 0.8rem;
   font-weight: 400;
   letter-spacing: 0.04em;
+  text-decoration: none;
   cursor: pointer;
   background: var(--chip);
   color: var(--chip-text);
   border-radius: 2px;
+}
+
+.archive-nav__btn--aside {
+  margin-left: auto;
+  padding: 0.38rem 0.7rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .archive-nav__btn.is-active {
@@ -3532,6 +3541,15 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
 
 .archive-section:last-child {
   margin-bottom: 0;
+}
+
+.archive-section--aside .archive-section__title {
+  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
+  letter-spacing: -0.04em;
+}
+
+html:has(body.case-study-page--pulse) {
+  scroll-behavior: smooth;
 }
 
 .archive-section__head {
@@ -3570,6 +3588,7 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
   position: relative;
   display: block;
   grid-column: span 6;
+  min-width: 0;
   padding: 0;
   border: 0;
   overflow: hidden;
@@ -3586,6 +3605,10 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
 
 .archive-tile--7 {
   grid-column: span 7;
+}
+
+.archive-tile--12 {
+  grid-column: span 12;
 }
 
 .archive-tile--5 {
@@ -3724,18 +3747,24 @@ html.custom-cursor-enabled .cursor.is-over-iframe {
   .archive-tile,
   .archive-tile--8,
   .archive-tile--7,
+  .archive-tile--12,
   .archive-tile--5,
   .archive-tile--4,
   .archive-tile--3 {
     grid-column: span 1;
   }
 
-  .archive-tile--lead {
+  .archive-tile--lead,
+  .archive-tile--12 {
     grid-column: span 2;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html:has(body.case-study-page--pulse) {
+    scroll-behavior: auto;
+  }
+
   .archive-tile img,
   .archive-tile video,
   .archive-tile__meta {

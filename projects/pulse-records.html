@@ -40,112 +40,13 @@
       </header>
 
       <nav class="archive-nav" aria-label="Work">
-        <button type="button" class="archive-nav__btn is-active" data-archive-filter="all">All</button>
-        <button type="button" class="archive-nav__btn" data-archive-filter="web">9lives</button>
-        <button type="button" class="archive-nav__btn" data-archive-filter="editorial">Editorial</button>
-        <button type="button" class="archive-nav__btn" data-archive-filter="motion">Motion</button>
-        <button type="button" class="archive-nav__btn" data-archive-filter="video">Video</button>
+        <a class="archive-nav__btn is-active" href="#editorial" data-archive-jump="editorial">Editorial</a>
+        <a class="archive-nav__btn" href="#video" data-archive-jump="video">Video</a>
+        <a class="archive-nav__btn" href="#web" data-archive-jump="web">9lives</a>
+        <a class="archive-nav__btn archive-nav__btn--aside" href="#references" data-archive-jump="references">References</a>
       </nav>
 
       <div class="archive">
-        <section class="archive-section" id="web" data-archive="web" aria-labelledby="web-title">
-          <header class="archive-section__head">
-            <h2 id="web-title" class="archive-section__title">9lives</h2>
-            <p class="archive-section__note">
-              Artist website, designed and developed.
-              <a class="link-underline" href="https://9lives.framer.website/" rel="noopener noreferrer" target="_blank">Live site</a>
-            </p>
-          </header>
-          <div class="archive-grid">
-            <button
-              type="button"
-              class="archive-tile archive-tile--8 archive-tile--wide archive-tile--lead archive-tile--left archive-tile--play gallery-tile"
-              data-lightbox-type="video"
-              data-lightbox-group="nines"
-              data-lightbox-src="../images/projects/9lives/final.mp4"
-              data-lightbox-caption="Designed and developed the 9lives artist website under Pulse Records. <a href=&quot;https://9lives.framer.website/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Live site</a>"
-              aria-label="Expand 9lives website demo"
-            >
-              <video muted loop playsinline autoplay preload="metadata" src="../images/projects/9lives/final.mp4"></video>
-              <span class="archive-tile__play" aria-hidden="true"></span>
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Final website</span>
-                <span class="archive-tile__desc">Designed and developed the artist site.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--4 archive-tile--wide archive-tile--left gallery-tile"
-              data-lightbox-type="image"
-              data-lightbox-group="nines"
-              data-lightbox-src="../images/projects/9lives/exploration-site.png"
-              data-lightbox-caption="Earlier build of the 9lives site. <a href=&quot;https://etn05.github.io/9lives/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>View the exploration</a>"
-              aria-label="Expand earlier 9lives site"
-            >
-              <img src="../images/projects/9lives/exploration-site.png" alt="Earlier 9lives website" width="3226" height="1814" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Earlier site</span>
-                <span class="archive-tile__desc">A first build of the same world.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
-              data-lightbox-group="concepts"
-              data-lightbox-src="../images/projects/9lives/concept-smell-the-pain.jpg"
-              data-lightbox-caption="Artist reference for 9lives. Smell the Pain."
-              aria-label="Expand Smell the Pain reference"
-            >
-              <img src="../images/projects/9lives/concept-smell-the-pain.jpg" alt="Smell the Pain reference" width="1000" height="687" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Smell the Pain</span>
-                <span class="archive-tile__desc">Reference from the artist.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
-              data-lightbox-group="concepts"
-              data-lightbox-src="../images/projects/9lives/concept-signal.jpg"
-              data-lightbox-caption="Artist reference for 9lives."
-              aria-label="Expand signal reference"
-            >
-              <img src="../images/projects/9lives/concept-signal.jpg" alt="Signal reference" width="550" height="560" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Signal</span>
-                <span class="archive-tile__desc">Reference from the artist.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
-              data-lightbox-group="concepts"
-              data-lightbox-src="../images/projects/9lives/concept-gilgamesh.jpg"
-              data-lightbox-caption="Artist reference for 9lives. Gilgamesh."
-              aria-label="Expand Gilgamesh reference"
-            >
-              <img src="../images/projects/9lives/concept-gilgamesh.jpg" alt="Gilgamesh reference" width="450" height="360" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Gilgamesh</span>
-                <span class="archive-tile__desc">Reference from the artist.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
-              data-lightbox-group="concepts"
-              data-lightbox-src="../images/projects/9lives/concept-virgin-in-black.jpg"
-              data-lightbox-caption="Artist reference for 9lives. Virgin in Black."
-              aria-label="Expand Virgin in Black reference"
-            >
-              <img src="../images/projects/9lives/concept-virgin-in-black.jpg" alt="Virgin in Black reference" width="1024" height="1024" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">Virgin in Black</span>
-                <span class="archive-tile__desc">Reference from the artist.</span>
-              </span>
-            </button>
-          </div>
-        </section>
 
         <section class="archive-section" id="editorial" data-archive="editorial" aria-labelledby="editorial-title">
           <header class="archive-section__head">
@@ -240,50 +141,13 @@
           </div>
         </section>
 
-        <section class="archive-section" id="motion" data-archive="motion" aria-labelledby="motion-title">
-          <header class="archive-section__head">
-            <h2 id="motion-title" class="archive-section__title">Motion</h2>
-            <p class="archive-section__note">
-              Apple Music banner for ZEP.
-              <a class="link-underline" href="https://music.apple.com/us/artist/zep/1582892045" rel="noopener noreferrer" target="_blank">On Apple Music</a>
-            </p>
-          </header>
-          <div class="archive-grid">
-            <button
-              type="button"
-              class="archive-tile archive-tile--5 archive-tile--square gallery-tile"
-              data-lightbox-src="../images/projects/pulse/motion-zep.gif"
-              data-lightbox-caption="Apple Music motion banner for ZEP. <a href=&quot;https://music.apple.com/us/artist/zep/1582892045&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Listen</a>"
-              aria-label="Expand ZEP motion banner"
-            >
-              <img src="../images/projects/pulse/motion-zep.gif" alt="Apple Music motion banner for ZEP" width="800" height="800" />
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">ZEP</span>
-                <span class="archive-tile__desc">Motion banner for Apple Music.</span>
-              </span>
-            </button>
-            <button
-              type="button"
-              class="archive-tile archive-tile--5 archive-tile--square archive-tile--play gallery-tile"
-              data-lightbox-type="video"
-              data-lightbox-src="../images/projects/9lives/exploration.mp4"
-              data-lightbox-caption="Motion study while designing the 9lives site."
-              aria-label="Expand 9lives motion study"
-            >
-              <video muted loop playsinline autoplay preload="metadata" src="../images/projects/9lives/exploration.mp4"></video>
-              <span class="archive-tile__play" aria-hidden="true"></span>
-              <span class="archive-tile__meta">
-                <span class="archive-tile__title">9lives study</span>
-                <span class="archive-tile__desc">Motion exploration for the site.</span>
-              </span>
-            </button>
-          </div>
-        </section>
-
         <section class="archive-section" id="video" data-archive="video" aria-labelledby="video-title">
           <header class="archive-section__head">
             <h2 id="video-title" class="archive-section__title">Video</h2>
-            <p class="archive-section__note">Music video edits in Premiere, for Dori Valentine.</p>
+            <p class="archive-section__note">
+              Music videos for Dori Valentine, then a motion banner for ZEP.
+              <a class="link-underline" href="https://music.apple.com/us/artist/zep/1582892045" rel="noopener noreferrer" target="_blank">On Apple Music</a>
+            </p>
           </header>
           <div class="archive-grid">
             <button
@@ -316,6 +180,146 @@
               <span class="archive-tile__meta">
                 <span class="archive-tile__title">missin out</span>
                 <span class="archive-tile__desc">Dori Valentine. Lyric video.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--5 archive-tile--square gallery-tile"
+              data-lightbox-src="../images/projects/pulse/motion-zep.gif"
+              data-lightbox-caption="Apple Music motion banner for ZEP. <a href=&quot;https://music.apple.com/us/artist/zep/1582892045&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Listen</a>"
+              aria-label="Expand ZEP motion banner"
+            >
+              <img src="../images/projects/pulse/motion-zep.gif" alt="Apple Music motion banner for ZEP" width="800" height="800" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">ZEP</span>
+                <span class="archive-tile__desc">Motion banner for Apple Music.</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section class="archive-section" id="web" data-archive="web" aria-labelledby="web-title">
+          <header class="archive-section__head">
+            <h2 id="web-title" class="archive-section__title">9lives</h2>
+            <p class="archive-section__note">
+              Artist website, designed and developed.
+              <a class="link-underline" href="https://9lives.framer.website/" rel="noopener noreferrer" target="_blank">Live site</a>
+              <span aria-hidden="true"> · </span>
+              <a class="link-underline" href="https://etn05.github.io/9lives/" rel="noopener noreferrer" target="_blank">Earlier build</a>
+            </p>
+          </header>
+          <div class="archive-grid">
+            <button
+              type="button"
+              class="archive-tile archive-tile--8 archive-tile--wide archive-tile--lead archive-tile--left archive-tile--play gallery-tile"
+              data-lightbox-type="video"
+              data-lightbox-group="nines"
+              data-lightbox-src="../images/projects/9lives/final.mp4"
+              data-lightbox-caption="Designed and developed the 9lives artist website under Pulse Records. <a href=&quot;https://9lives.framer.website/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Live site</a>"
+              aria-label="Expand 9lives website demo"
+            >
+              <video muted loop playsinline autoplay preload="metadata" src="../images/projects/9lives/final.mp4"></video>
+              <span class="archive-tile__play" aria-hidden="true"></span>
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Final website</span>
+                <span class="archive-tile__desc">Designed and developed the artist site.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--4 archive-tile--wide archive-tile--play gallery-tile"
+              data-lightbox-type="video"
+              data-lightbox-group="nines"
+              data-lightbox-src="../images/projects/9lives/exploration.mp4"
+              data-lightbox-caption="Earlier build of the 9lives site. <a href=&quot;https://etn05.github.io/9lives/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>View the site</a>"
+              aria-label="Expand the earlier 9lives build"
+            >
+              <video muted loop playsinline autoplay preload="metadata" src="../images/projects/9lives/exploration.mp4"></video>
+              <span class="archive-tile__play" aria-hidden="true"></span>
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Earlier build</span>
+                <span class="archive-tile__desc">Motion study of the first site.</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section class="archive-section archive-section--aside" id="references" data-archive="references" aria-labelledby="references-title">
+          <header class="archive-section__head">
+            <h2 id="references-title" class="archive-section__title">References</h2>
+            <p class="archive-section__note">
+              Given by the artist, with
+              <a class="link-underline" href="https://year0001.com" rel="noopener noreferrer" target="_blank">year0001</a>.
+            </p>
+          </header>
+          <div class="archive-grid">
+            <button
+              type="button"
+              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
+              data-lightbox-group="concepts"
+              data-lightbox-src="../images/projects/9lives/concept-smell-the-pain.jpg"
+              data-lightbox-caption="Artist reference for 9lives. Smell the Pain."
+              aria-label="Expand Smell the Pain reference"
+            >
+              <img src="../images/projects/9lives/concept-smell-the-pain.jpg" alt="Smell the Pain reference" width="1000" height="687" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Smell the Pain</span>
+                <span class="archive-tile__desc">Reference from the artist.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
+              data-lightbox-group="concepts"
+              data-lightbox-src="../images/projects/9lives/concept-signal.jpg"
+              data-lightbox-caption="Artist reference for 9lives."
+              aria-label="Expand signal reference"
+            >
+              <img src="../images/projects/9lives/concept-signal.jpg" alt="Signal reference" width="550" height="560" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Signal</span>
+                <span class="archive-tile__desc">Reference from the artist.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
+              data-lightbox-group="concepts"
+              data-lightbox-src="../images/projects/9lives/concept-gilgamesh.jpg"
+              data-lightbox-caption="Artist reference for 9lives. Gilgamesh."
+              aria-label="Expand Gilgamesh reference"
+            >
+              <img src="../images/projects/9lives/concept-gilgamesh.jpg" alt="Gilgamesh reference" width="450" height="360" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Gilgamesh</span>
+                <span class="archive-tile__desc">Reference from the artist.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--3 archive-tile--square gallery-tile"
+              data-lightbox-group="concepts"
+              data-lightbox-src="../images/projects/9lives/concept-virgin-in-black.jpg"
+              data-lightbox-caption="Artist reference for 9lives. Virgin in Black."
+              aria-label="Expand Virgin in Black reference"
+            >
+              <img src="../images/projects/9lives/concept-virgin-in-black.jpg" alt="Virgin in Black reference" width="1024" height="1024" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">Virgin in Black</span>
+                <span class="archive-tile__desc">Reference from the artist.</span>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="archive-tile archive-tile--12 archive-tile--wide gallery-tile"
+              data-lightbox-src="../images/projects/9lives/year0001.png"
+              data-lightbox-caption="year0001, a reference for the 9lives site. <a href=&quot;https://year0001.com&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;>Visit year0001</a>"
+              aria-label="Expand the year0001 reference"
+            >
+              <img src="../images/projects/9lives/year0001.png" alt="year0001 catalogue" width="1959" height="1540" />
+              <span class="archive-tile__meta">
+                <span class="archive-tile__title">year0001</span>
+                <span class="archive-tile__desc">A reference for the artist site.</span>
               </span>
             </button>
           </div>
@@ -392,27 +396,36 @@
           );
         }
 
-        var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-archive-filter]"));
+        var links = Array.prototype.slice.call(document.querySelectorAll("[data-archive-jump]"));
         var sections = Array.prototype.slice.call(document.querySelectorAll("[data-archive]"));
 
-        function applyArchive(tag, shouldScroll) {
-          buttons.forEach(function (button) {
-            button.classList.toggle("is-active", button.getAttribute("data-archive-filter") === tag);
+        function setActive(id) {
+          links.forEach(function (link) {
+            var on = link.getAttribute("data-archive-jump") === id;
+            link.classList.toggle("is-active", on);
+            if (on) link.setAttribute("aria-current", "true");
+            else link.removeAttribute("aria-current");
           });
-          sections.forEach(function (section) {
-            section.hidden = tag !== "all" && section.getAttribute("data-archive") !== tag;
-          });
-          if (shouldScroll && tag !== "all") {
-            var target = document.getElementById(tag);
-            if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
         }
 
-        buttons.forEach(function (button) {
-          button.addEventListener("click", function () {
-            applyArchive(button.getAttribute("data-archive-filter") || "all", true);
+        if ("IntersectionObserver" in window && sections.length) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              var visible = entries
+                .filter(function (entry) {
+                  return entry.isIntersecting;
+                })
+                .sort(function (a, b) {
+                  return b.intersectionRatio - a.intersectionRatio;
+                })[0];
+              if (visible) setActive(visible.target.id);
+            },
+            { rootMargin: "-18% 0px -50% 0px", threshold: [0.2, 0.45, 0.7] }
+          );
+          sections.forEach(function (section) {
+            observer.observe(section);
           });
-        });
+        }
       })();
     </script>
   </body>
